@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/netflix-clone-upgrade/static/css/main.f6d8eb20.css",
+    "main.js": "/netflix-clone-upgrade/static/js/main.6db477bc.js",
+    "static/js/787.e5f53928.chunk.js": "/netflix-clone-upgrade/static/js/787.e5f53928.chunk.js",
+    "index.html": "/netflix-clone-upgrade/index.html",
+    "main.f6d8eb20.css.map": "/netflix-clone-upgrade/static/css/main.f6d8eb20.css.map",
+    "main.6db477bc.js.map": "/netflix-clone-upgrade/static/js/main.6db477bc.js.map",
+    "787.e5f53928.chunk.js.map": "/netflix-clone-upgrade/static/js/787.e5f53928.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f6d8eb20.css",
+    "static/js/main.6db477bc.js"
+  ]
+}
